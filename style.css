@@ -1,0 +1,48 @@
+button {
+  height: 100px;
+  width: 220px;
+  background: rgba(200, 200, 200, 0.428);
+  border: 1px solid gray;
+  border-radius: 5px;
+  margin: 5px;
+  font-size: large;
+  font-weight: 700;
+  text-align: center;
+}
+h1 {
+  text-align: center;
+}
+
+.box {
+  display: flex;
+  justify-content: center;
+  margin-top: 150px;
+}
+.randomBox {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+input {
+  background: rgba(200, 200, 200, 0.428);
+  border-radius: 5px;
+  margin: 50px;
+  text-align: center;
+  height: 100px;
+  width: 600px;
+}
+.randomButton {
+  margin-left: 40px;
+  cursor: pointer;
+  margin-top: 50px;
+}
+#display {
+  background: rgba(200, 200, 200, 0.428);
+  padding: 50px;
+  width: 200px;
+  border: 1px solid green;
+  /* margin-left: 10%; */
+  text-align: center;
+  margin-top: 50px;
+}
